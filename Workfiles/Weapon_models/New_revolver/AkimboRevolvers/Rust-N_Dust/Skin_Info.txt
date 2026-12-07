@@ -12,11 +12,12 @@ Ex.
 
 ====Fill the info here====
 
-Weapon: Human Sword
+Weapon: Duel revolvers
 
-Skin Name: Template Skin
 
-Skin Description: Template colors used for example skin
+Skin Name: Rust-N-Dust
 
-Skin Author: Toaster Arena
+Skin Description: A rusty frame with riveted together scrap created by an unknown swu by all means this gun shouldn't fire... Be shure to get a tetanus shot just in case.
+
+Skin Author: BoxOfRocks
 
