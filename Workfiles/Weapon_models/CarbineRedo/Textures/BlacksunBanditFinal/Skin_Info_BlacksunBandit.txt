@@ -1,0 +1,19 @@
+====Naming convertsion for textures is as follows====
+
+T_(Weapon Name)_(Skin Name)_(Materialtype)
+
+Ex. 
+    T_WPN_HumanSword_RedDecay_BaseColor
+    T_WPN_HumanSword_NormalMap
+    T_WPN_HumanSword_OclussionRougnessMetalic
+    T_WPN_HumanSword_Emissive
+
+
+
+====Fill the info here====
+
+Weapon: Carbine
+Skin Name: Blacksun Bandit
+
+Skin Description: No target was too big for the Blacksun Bandit, until one was. Stay ambitious, but find your limits before they find you.
+Skin Author: Zenith-5
