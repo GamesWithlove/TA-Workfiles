@@ -1,0 +1,19 @@
+====Naming convertsion for textures is as follows====
+
+T_(Weapon Name)_(Skin Name)_(Materialtype)
+
+Ex. 
+    T_WPN_HumanSword_RedDecay_BaseColor
+    T_WPN_HumanSword_NormalMap
+    T_WPN_HumanSword_OclussionRougnessMetalic
+    T_WPN_HumanSword_Emissive
+
+
+
+====Fill the info here====
+
+Weapon: Duel Revolvers
+Skin Name: Gilded Diamond
+
+Skin Description: A pair of duel revolvers that once belonged to a legendary gunslinger. Carry the legacy.
+Skin Author: Zenith-5

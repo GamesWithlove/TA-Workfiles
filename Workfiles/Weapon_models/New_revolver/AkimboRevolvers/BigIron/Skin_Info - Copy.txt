@@ -1,0 +1,20 @@
+====Naming convertsion for textures is as follows====
+
+T_(Weapon Name)_(Skin Name)_(Materialtype)
+
+Ex. 
+    T_WPN_HumanSword_RedDecay_BaseColor
+    T_WPN_HumanSword_NormalMap
+    T_WPN_HumanSword_OclussionRougnessMetalic
+    T_WPN_HumanSword_Emissive
+
+
+
+====Fill the info here====
+
+Weapon: Duel Revolvers
+Skin Name: Big-Irons
+
+Skin Description: A pair of duel revolvers created by an individual whom was inspired by an ancient human song
+Skin Author: BoxOfRocks
+

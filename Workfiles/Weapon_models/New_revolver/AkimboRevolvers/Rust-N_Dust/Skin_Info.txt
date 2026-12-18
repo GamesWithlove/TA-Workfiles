@@ -1,0 +1,23 @@
+====Naming convertsion for textures is as follows====
+
+T_(Weapon Name)_(Skin Name)_(Materialtype)
+
+Ex. 
+    T_WPN_HumanSword_RedDecay_BaseColor
+    T_WPN_HumanSword_NormalMap
+    T_WPN_HumanSword_OclussionRougnessMetalic
+    T_WPN_HumanSword_Emissive
+
+
+
+====Fill the info here====
+
+Weapon: Duel revolvers
+
+
+Skin Name: Rust-N-Dust
+
+Skin Description: A rusty frame with riveted together scrap created by an unknown SWU by all means this gun shouldn't fire... Be sure to get a tetanus shot just in case.
+
+Skin Author: BoxOfRocks
+

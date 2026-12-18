@@ -1,0 +1,7 @@
+Weapon: RocketLauncher
+
+Skin Name: Zenithium
+
+Skin Description: Awesome RGB gun that shoots bullets
+
+Skin Author: Teo Supreme
